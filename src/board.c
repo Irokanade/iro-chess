@@ -749,8 +749,8 @@ void print_move_list(moves *move_list) {
         
         #ifdef WIN64
             // print move
-            printf("      %s%s%c   %c         %d         %d         %d         %d\n", square_to_coordinates[get_move_source(move)],
-                                                                                  square_to_coordinates[get_move_target(move)],
+            printf("      %s%s%c   %c         %d         %d         %d         %d\n", SQUARE_TO_COORDINATES[get_move_source(move)],
+                                                                                  SQUARE_TO_COORDINATES[get_move_target(move)],
                                                                                   get_move_promoted(move) ? promoted_pieces[get_move_promoted(move)] : ' ',
                                                                                   ascii_pieces[get_move_piece(move)],
                                                                                   get_move_capture(move) ? 1 : 0,

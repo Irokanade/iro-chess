@@ -432,7 +432,7 @@ void uci_loop() {
     char input[2000];
     
     // print engine info
-    printf("id name BBC %s\n", version);
+    printf("id name BBC %s\n", ENGINE_VERSION);
     printf("id author Irokanade\n");
     printf("option name Hash type spin default 64 min 4 max %d\n", max_hash);
     printf("uciok\n");
@@ -486,7 +486,7 @@ void uci_loop() {
         } else if (strncmp(input, "uci", 3) == 0) {
             // parse UCI "uci" command
             // print engine info
-            printf("id name BBC %s\n", version);
+            printf("id name BBC %s\n", ENGINE_VERSION);
             printf("id author Irokanade\n");
             printf("uciok\n");
         } else if (!strncmp(input, "setoption name Hash value ", 26)) {			

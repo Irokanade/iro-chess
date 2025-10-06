@@ -2,7 +2,7 @@ SRCDIR = src
 BINDIR = bin
 TARGET = iro-chess
 SOURCES = $(SRCDIR)/board.c $(SRCDIR)/eval.c $(SRCDIR)/hashkeys.c $(SRCDIR)/perft.c $(SRCDIR)/search.c $(SRCDIR)/uci.c $(SRCDIR)/util.c $(SRCDIR)/main.c
-CFLAGS = -O3 -ffast-math
+CFLAGS = -Ofast
 
 all: mac
 
